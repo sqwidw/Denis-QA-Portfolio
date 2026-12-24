@@ -26,17 +26,70 @@ Junior QA Engineer | Manual Testing | API Testing | SQL | Test Documentation
 - Основы мобильного тестирования
 - Основы CI/CD
 
+
+
 ## Инструменты и технологии
 
-- **Управление тестированием:** Jira, Qase, Test IT, Azure DevOps, YouTrack
-- **API-тестирование:** Postman, Swagger
-- **Веб-тестирование:** Chrome DevTools
-- **Базы данных:** MySQL
-- **Мобильное тестирование:** Android Studio, Charles Proxy, Fiddler
-- **Контроль версий:** Git, GitHub
-- **Командная строка:** Bash
-- **CI/CD:** Jenkins
+### Управление тестированием
+
+<p align="left">
+  <img src="images/jira.png" width="40" alt="Jira"/>
+  <img src="images/qase.svg" width="40" alt="qase"/>
+  <img src="images/azuredevops.svg" width="40" alt="azuredevops"/>
+  <img src="images/youtrack.svg" width="40" alt="YouTrack"/>
+  <img src="images/testIT.png" width="40" alt="Test IT"/>
+</p>
+
+### API-тестирование
+
+<p align="left">
+  <img src="images/postman.png" width="40" alt="Postman"/>
+  <img src="images/swagger.png" width="40" alt="Swagger"/>
+</p>
+
+### Веб-тестирование
+
+<p align="left">
+  <img src="images/devtools.png" width="40" alt="Chrome DevTools"/>
+</p>
+
+### Базы данных
+
+<p align="left">
+  <img src="images/MySQL.svg" width="40" alt="MySQL"/>
+</p>
+
+### Мобильное тестирование
+
+<p align="left">
+  <img src="images/android_studio.svg" width="40" alt="Android Studio"/>
+  <img src="images/charles.png" width="40" alt="Charles Proxy"/>
+  <img src="images/fiddler.png" width="40" alt="Fiddler"/>
+</p>
+
+### Контроль версий
+
+<p align="left">
+  <img src="images/git.svg" width="40" alt="Git"/>
+  <img src="images/github.png" width="40" alt="GitHub"/>
+</p>
+
+### Командная строка
+
+<p align="left">
+  <img src="images/bash.png" width="40" alt="Bash"/>
+</p>
+
+### CI/CD
+
+<p align="left">
+  <img src="images/jenkins.svg" width="40" alt="Jenkins"/>
+</p>
+
+
 
 ## Дополнительное обучение
 
-- Java (изучаю)
+<p align="left">
+  <img src="images/java.png" width="40" alt="JAVA"/>     - изучаю
+</p>
