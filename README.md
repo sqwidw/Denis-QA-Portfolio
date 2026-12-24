@@ -33,57 +33,57 @@ Junior QA Engineer | Manual Testing | API Testing | SQL | Test Documentation
 ### Управление тестированием
 
 <p align="left">
-  <img src="images/jira.png" width="40" alt="Jira"/>
-  <img src="images/qase.svg" width="40" alt="qase"/>
-  <img src="images/azuredevops.svg" width="40" alt="azuredevops"/>
-  <img src="images/youtrack.svg" width="40" alt="YouTrack"/>
-  <img src="images/testIT.png" width="40" alt="Test IT"/>
+  <img src="images/jira.png" width="40" alt="Jira" title="Jira"/>
+  <img src="images/qase.svg" width="40" alt="qase" title="QASE.io"/>
+  <img src="images/azuredevops.svg" width="40" alt="azuredevops" title="azure_DevOps"/>
+  <img src="images/youtrack.svg" width="40" alt="YouTrack" title="YouTrack"/>
+  <img src="images/testIT.png" width="40" alt="Test IT" title="Test_IT"/>
 </p>
 
 ### API-тестирование
 
 <p align="left">
-  <img src="images/postman.png" width="40" alt="Postman"/>
-  <img src="images/swagger.png" width="40" alt="Swagger"/>
+  <img src="images/postman.png" width="40" alt="Postman" title="Postman"/>
+  <img src="images/swagger.png" width="40" alt="Swagger" title="Swagger"/>
 </p>
 
 ### Веб-тестирование
 
 <p align="left">
-  <img src="images/devtools.png" width="40" alt="Chrome DevTools"/>
+  <img src="images/devtools.png" width="40" alt="Chrome DevTools" title="DevTools"/>
 </p>
 
 ### Базы данных
 
 <p align="left">
-  <img src="images/MySQL.svg" width="40" alt="MySQL"/>
+  <img src="images/MySQL.svg" width="40" alt="MySQL" title="MySQL"/>
 </p>
 
 ### Мобильное тестирование
 
 <p align="left">
-  <img src="images/android_studio.svg" width="40" alt="Android Studio"/>
-  <img src="images/charles.png" width="40" alt="Charles Proxy"/>
-  <img src="images/fiddler.png" width="40" alt="Fiddler"/>
+  <img src="images/android_studio.svg" width="40" alt="Android Studio" title="Android_Studio"/>
+  <img src="images/charles.png" width="40" alt="Charles Proxy" title="Charles_Proxy"/>
+  <img src="images/fiddler.png" width="40" alt="Fiddler" title="Fiddler"/>
 </p>
 
 ### Контроль версий
 
 <p align="left">
-  <img src="images/git.svg" width="40" alt="Git"/>
-  <img src="images/github.png" width="40" alt="GitHub"/>
+  <img src="images/git.svg" width="40" alt="Git" title="Git"/>
+  <img src="images/github.png" width="40" alt="GitHub" title="GitHub"/>
 </p>
 
 ### Командная строка
 
 <p align="left">
-  <img src="images/bash.png" width="40" alt="Bash"/>
+  <img src="images/bash.png" width="40" alt="Bash" title="Bash"/>
 </p>
 
 ### CI/CD
 
 <p align="left">
-  <img src="images/jenkins.svg" width="40" alt="Jenkins"/>
+  <img src="images/jenkins.svg" width="40" alt="Jenkins" title="Jenkins"/>
 </p>
 
 
@@ -91,5 +91,5 @@ Junior QA Engineer | Manual Testing | API Testing | SQL | Test Documentation
 ## Дополнительное обучение
 
 <p align="left">
-  <img src="images/java.png" width="40" alt="JAVA"/>     - изучаю
+  <img src="images/java.png" width="40" alt="JAVA" title="JAVA"/>     - изучаю
 </p>
